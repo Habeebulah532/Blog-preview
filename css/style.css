@@ -1,0 +1,62 @@
+body{
+    background-color:hsl(47, 88%, 63%) ;
+}
+.container{
+   justify-content: center;
+   align-items: center;
+   display: flex;
+   padding: 20px;
+
+   
+}
+
+.inner{background-color: white;
+    border-radius: 12px;
+    max-width: 300px;
+    padding: 28px;
+    box-shadow: 5px 10px black;
+    border: 1px solid black;
+
+}
+
+.im{ border-radius: 6px;
+    /* display: block;
+    width: 150px;
+    height: auto; */
+    width: 300px;
+    /* border-top-left-radius: 12px;
+    border-top-right-radius: 12px; */
+
+}
+
+.learn{
+    display: inline-block;
+    background: hsl(47, 88%, 63%); ;
+    color: black;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+    margin-top: 6px;
+}
+
+.a{ color: hsl(0, 0%, 42%);
+}
+.Greg{font-weight: bold;
+
+}
+.Greg img{width: 15px;
+    height: 15px;
+
+}
+
+.attribution{
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+.attribution a{
+    /* text-decoration: none; */
+    color: white;
+}
